@@ -1,8 +1,8 @@
 {
-  "version": "1.61",
-  "file": "용강업무도우미 업데이트 파일 v1.61(20261221).zip",
-  "sha256": "89aab6ecd2dd338b23e455542a940d470f290055369c291d80c0cc44250f2dfd",
-  "size": 2434101,
+  "version": "1.62",
+  "file": "용강업무도우미 업데이트 파일 v1.62(20261221).zip",
+  "sha256": "4b3f24b229bc4f19a58f594c8fde7f89c98e170af6fa12d920797eaf405dbe65",
+  "size": 2439449,
   "requirements_sha256": "38efd1e1d266c2d48ad2ccaa0e754eaa8b77692ae944c33f25d7bdd3c7c33435",
-  "notes": "자동 업데이트·설치 프로그램"
+  "notes": "알림: 수업 시작·시간표 바뀜·새 결재·쪽지"
 }
