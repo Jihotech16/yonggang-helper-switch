@@ -1,8 +1,8 @@
 {
-  "version": "1.62",
-  "file": "용강업무도우미 업데이트 파일 v1.62(20261221).zip",
-  "sha256": "4b3f24b229bc4f19a58f594c8fde7f89c98e170af6fa12d920797eaf405dbe65",
-  "size": 2439449,
+  "version": "1.63",
+  "file": "용강업무도우미 업데이트 파일 v1.63(20261221).zip",
+  "sha256": "2bb4fac02d3ad894703883bea5bbcf4d4cf2c872b7051a8e166690a540acdb10",
+  "size": 2674285,
   "requirements_sha256": "38efd1e1d266c2d48ad2ccaa0e754eaa8b77692ae944c33f25d7bdd3c7c33435",
-  "notes": "알림: 수업 시작·시간표 바뀜·새 결재·쪽지"
+  "notes": "아이콘을 학교 교표로"
 }
