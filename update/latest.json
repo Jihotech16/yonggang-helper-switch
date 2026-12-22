@@ -1,8 +1,8 @@
 {
-  "version": "1.65",
-  "file": "용강업무도우미 업데이트 파일 v1.65(20261222).zip",
-  "sha256": "a483f11c09859a0cf317ff06d35270a415f96be76aebae5af11e014414b987c5",
-  "size": 2678102,
+  "version": "1.66",
+  "file": "용강업무도우미 업데이트 파일 v1.66(20261222).zip",
+  "sha256": "a513379d9cb138b8a5aeb8e2132dd8efe17110bdc5366a016a49ba2e13225b58",
+  "size": 2678366,
   "requirements_sha256": "38efd1e1d266c2d48ad2ccaa0e754eaa8b77692ae944c33f25d7bdd3c7c33435",
-  "notes": "화면 다듬기: 복무 신청 창·첫 화면·설정"
+  "notes": "확인 후 상신 안내: 나이스에서 마지막 [확인]은 직접"
 }
