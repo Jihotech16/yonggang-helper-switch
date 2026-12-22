@@ -1,8 +1,8 @@
 {
-  "version": "1.68",
-  "file": "용강업무도우미 업데이트 파일 v1.68(20261222).zip",
-  "sha256": "99f923f83c156658ebcd82f2a8a85067fa0b73bed91c023486104a7ee4ff093c",
-  "size": 2681479,
+  "version": "1.69",
+  "file": "용강업무도우미 업데이트 파일 v1.69(20261222).zip",
+  "sha256": "0fc6208ee9b33ac52fec066a4152a021c6b97ff2604fdc30796b832c73452c0a",
+  "size": 2682267,
   "requirements_sha256": "38efd1e1d266c2d48ad2ccaa0e754eaa8b77692ae944c33f25d7bdd3c7c33435",
-  "notes": "업데이트 확인·로그인 자동 연장 고침"
+  "notes": "켤 때 창 자리 바로잡기"
 }
