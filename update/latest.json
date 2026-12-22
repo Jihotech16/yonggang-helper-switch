@@ -1,8 +1,8 @@
 {
-  "version": "1.64",
-  "file": "용강업무도우미 업데이트 파일 v1.64(20261222).zip",
-  "sha256": "46796b3617b69aebfd4062310f1eb6658d128743c0afdbed8f24a44d9fe5c1d8",
-  "size": 2677037,
+  "version": "1.65",
+  "file": "용강업무도우미 업데이트 파일 v1.65(20261222).zip",
+  "sha256": "a483f11c09859a0cf317ff06d35270a415f96be76aebae5af11e014414b987c5",
+  "size": 2678102,
   "requirements_sha256": "38efd1e1d266c2d48ad2ccaa0e754eaa8b77692ae944c33f25d7bdd3c7c33435",
-  "notes": "로그인 자동 연장 개선, 육아시간 채우기(시험 중)"
+  "notes": "화면 다듬기: 복무 신청 창·첫 화면·설정"
 }
