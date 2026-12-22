@@ -1,8 +1,8 @@
 {
-  "version": "1.66",
-  "file": "용강업무도우미 업데이트 파일 v1.66(20261222).zip",
-  "sha256": "a513379d9cb138b8a5aeb8e2132dd8efe17110bdc5366a016a49ba2e13225b58",
-  "size": 2678366,
+  "version": "1.67",
+  "file": "용강업무도우미 업데이트 파일 v1.67(20261222).zip",
+  "sha256": "f2519e1aee52caa787b33d3471bfbde6c3e8ad199f015b7b0a60cf348f777a91",
+  "size": 2680872,
   "requirements_sha256": "38efd1e1d266c2d48ad2ccaa0e754eaa8b77692ae944c33f25d7bdd3c7c33435",
-  "notes": "확인 후 상신 안내: 나이스에서 마지막 [확인]은 직접"
+  "notes": "육아시간: 자녀명·체크칸·사유 '자녀 돌봄'"
 }
