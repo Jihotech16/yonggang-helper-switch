@@ -1,8 +1,8 @@
 {
-  "version": "1.67",
-  "file": "용강업무도우미 업데이트 파일 v1.67(20261222).zip",
-  "sha256": "f2519e1aee52caa787b33d3471bfbde6c3e8ad199f015b7b0a60cf348f777a91",
-  "size": 2680872,
+  "version": "1.68",
+  "file": "용강업무도우미 업데이트 파일 v1.68(20261222).zip",
+  "sha256": "99f923f83c156658ebcd82f2a8a85067fa0b73bed91c023486104a7ee4ff093c",
+  "size": 2681479,
   "requirements_sha256": "38efd1e1d266c2d48ad2ccaa0e754eaa8b77692ae944c33f25d7bdd3c7c33435",
-  "notes": "육아시간: 자녀명·체크칸·사유 '자녀 돌봄'"
+  "notes": "업데이트 확인·로그인 자동 연장 고침"
 }
